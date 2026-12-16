@@ -1,0 +1,6 @@
+# Lightweight runtime dependencies for Streamlit Community Cloud (no pm4py/duckdb needed at UI runtime)
+streamlit==1.57.0
+pandas==2.2.3
+plotly==6.7.0
+pyarrow==24.0.0
+openpyxl==3.1.5
